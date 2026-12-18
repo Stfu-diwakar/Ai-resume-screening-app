@@ -1,9 +1,4 @@
 
-/* =========================================================
-   HIRESENSE AI — COMPLETE STREAMLIT DESIGN SYSTEM
-   Theme: Midnight Navy + Mint + Lavender
-   Font: Inter
-========================================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
@@ -35,10 +30,6 @@
     --shadow: 0 12px 32px rgba(0,0,0,.18);
     --transition: all .2s ease;
 }
-
-/* =========================================================
-   GLOBAL RESET & TYPOGRAPHY
-========================================================= */
 
 * {
     box-sizing: border-box;
@@ -129,10 +120,6 @@ hr {
     margin: 1.4rem 0 !important;
 }
 
-/* =========================================================
-   LAYOUT & ALIGNMENT
-========================================================= */
-
 [data-testid="stHorizontalBlock"] {
     align-items: stretch !important;
     gap: 1.2rem !important;
@@ -154,10 +141,6 @@ hr {
 [data-testid="stCaptionContainer"] {
     overflow-wrap: anywhere;
 }
-
-/* =========================================================
-   SIDEBAR
-========================================================= */
 
 [data-testid="stSidebar"] {
     background: linear-gradient(
@@ -183,10 +166,6 @@ hr {
 [data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
     gap: .8rem;
 }
-
-/* =========================================================
-   HERO / MAIN HEADER
-========================================================= */
 
 .main-header {
     position: relative;
@@ -241,10 +220,6 @@ hr {
     margin-top: .7rem !important;
 }
 
-/* =========================================================
-   NAVIGATION TABS
-========================================================= */
-
 .stTabs {
     margin-top: .5rem;
 }
@@ -291,10 +266,6 @@ hr {
 .stTabs [data-baseweb="tab-highlight"] {
     background: var(--mint) !important;
 }
-
-/* =========================================================
-   CARDS & PANELS
-========================================================= */
 
 [data-testid="stVerticalBlockBorderWrapper"],
 [data-testid="stExpander"],
@@ -370,10 +341,6 @@ hr {
     line-height: 1.6;
 }
 
-/* =========================================================
-   BUTTONS — TEXT & ALIGNMENT FIX
-========================================================= */
-
 .stButton > button,
 .stDownloadButton > button,
 [data-testid="stFormSubmitButton"] > button,
@@ -414,8 +381,6 @@ hr {
     transition: var(--transition);
     box-shadow: 0 4px 15px rgba(0,0,0,.12);
 }
-
-/* Streamlit nested button content */
 
 .stButton > button *,
 .stDownloadButton > button *,
@@ -459,10 +424,6 @@ hr {
     transform: none !important;
 }
 
-/* =========================================================
-   INPUTS & SELECTORS
-========================================================= */
-
 [data-testid="stTextInput"],
 [data-testid="stTextArea"],
 [data-testid="stSelectbox"],
@@ -504,10 +465,6 @@ textarea,
     color: var(--muted) !important;
 }
 
-/* =========================================================
-   METRICS
-========================================================= */
-
 [data-testid="stMetric"] {
     height: 100%;
     min-width: 0;
@@ -528,10 +485,6 @@ textarea,
     font-weight: 800;
     overflow-wrap: anywhere;
 }
-
-/* =========================================================
-   TABLES & CHARTS
-========================================================= */
 
 [data-testid="stDataFrame"],
 [data-testid="stTable"] {
@@ -556,10 +509,6 @@ textarea,
     overflow: hidden;
 }
 
-/* =========================================================
-   ALERTS & STATUS MESSAGES
-========================================================= */
-
 [data-testid="stAlert"] {
     background: rgba(22,34,57,.9) !important;
     border: 1px solid var(--border) !important;
@@ -570,10 +519,6 @@ textarea,
 [data-testid="stAlert"] p {
     color: var(--text) !important;
 }
-
-/* =========================================================
-   SKILLS & EVIDENCE
-========================================================= */
 
 .skill-badge {
     display: inline-flex;
@@ -602,10 +547,6 @@ textarea,
     overflow-wrap: anywhere;
 }
 
-/* =========================================================
-   ACCESSIBILITY & FOCUS
-========================================================= */
-
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
@@ -618,10 +559,6 @@ a:focus-visible {
     background: rgba(104,228,197,.3);
     color: white;
 }
-
-/* =========================================================
-   RESPONSIVE — TABLET
-========================================================= */
 
 @media (max-width: 900px) {
 
@@ -644,10 +581,6 @@ a:focus-visible {
         font-size: .84rem;
     }
 }
-
-/* =========================================================
-   RESPONSIVE — MOBILE
-========================================================= */
 
 @media (max-width: 640px) {
 
@@ -694,10 +627,6 @@ a:focus-visible {
     }
 }
 
-/* =========================================================
-   RESPONSIVE — SMALL PHONES
-========================================================= */
-
 @media (max-width: 420px) {
 
     .block-container {
@@ -713,11 +642,6 @@ a:focus-visible {
         font-size: 1.5rem;
     }
 }
-
-
-/* =========================================================
-   ABOUT TAB & FINAL POLISH
-========================================================= */
 
 .stTabs [data-baseweb="tab-list"] {
     scrollbar-width: thin;
@@ -770,8 +694,6 @@ a:focus-visible {
     }
 }
 
-
-/* HIRESENSE — MOTION, CLARITY & MICRO-INTERACTIONS */
 @keyframes hiresense-rise-in {
     from { opacity: 0; transform: translateY(8px); }
     to { opacity: 1; transform: translateY(0); }
@@ -845,8 +767,6 @@ a:focus-visible {
     .score-summary-card { padding: 1.35rem 1rem; }
 }
 
-
-/* WORKFLOW UX — clearer hierarchy and calmer spacing */
 .block-container {
     max-width: 1440px;
 }
